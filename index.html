@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Meme Machines - Simulador de Arrancada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">F1 Meme Machines</h1>
+            <p class="subtitle">Simulador de Arrancada</p>
+        </header>
+
+        <div class="participant-section">
+            <div class="participant-input">
+                <input type="text" id="participantName" placeholder="Ingresa tu nombre o alias" maxlength="20">
+                <button id="addParticipant" class="btn btn-primary">Agregar Participante</button>
+            </div>
+            <div class="current-participant">
+                <span id="currentParticipant">Piloto: Anónimo</span>
+            </div>
+        </div>
+
+        <div class="traffic-lights-container">
+            <div class="traffic-light" id="light1">
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+            </div>
+            <div class="traffic-light" id="light2">
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+            </div>
+            <div class="traffic-light" id="light3">
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+            </div>
+            <div class="traffic-light" id="light4">
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+            </div>
+            <div class="traffic-light" id="light5">
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+                <div class="light red"></div>
+            </div>
+        </div>
+
+        <div class="timer-section">
+            <div class="timer-display">
+                <span id="timer">00:00:000</span>
+            </div>
+            <div class="timer-controls">
+                <button id="startButton" class="btn btn-start">¡ARRANCA!</button>
+                <button id="resetButton" class="btn btn-reset">Reiniciar</button>
+            </div>
+        </div>
+
+        <div class="status-section">
+            <div id="status" class="status">Presiona ESPACIO o el botón para arrancar</div>
+        </div>
+
+        <div class="history-section">
+            <h3>Historial de Tiempos</h3>
+            <div id="historyList" class="history-list">
+                <p class="no-times">No hay tiempos registrados aún</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
