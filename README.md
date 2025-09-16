@@ -35,3 +35,4 @@ Este proyecto está optimizado para Vercel y se despliega automáticamente.
 ---
 
 **Síguenos en Facebook: [F1 Meme Machines](https://facebook.com/f1mememachines)**
+"# simuladorF1" 
